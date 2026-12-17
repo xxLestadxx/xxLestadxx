@@ -2,7 +2,7 @@
 
 ## 🙋‍♂️ About Me 
 
-Currently living in Sofia, Bulgaria. I have an affinity for blockchain technologies.
+Currently living in Sofia, Bulgaria.
 
 <h3 align="left">Some of the things I accomplished:</h3>
 <ul>
